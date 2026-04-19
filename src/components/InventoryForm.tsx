@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useState, useRef, useCallback } from "react";
 import type { Product, ProductBadge } from "@/types/product";
-import { brandConfig } from "@/brand.config";
+import { brandConfig } from '@/config/brand.config';
 import { formatPrice } from "@/lib/utils/format";
 
 interface InventoryFormProps {

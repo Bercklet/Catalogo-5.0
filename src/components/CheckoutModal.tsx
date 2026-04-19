@@ -18,7 +18,7 @@
 import { useState } from "react";
 import { useCartStore } from "@/store/cart.store";
 import { formatPrice }  from "@/lib/utils/format";
-import { brandConfig }  from "@/brand.config";
+import { brandConfig }  from "@/config/brand.config";
 
 interface ShippingForm {
   name:       string;

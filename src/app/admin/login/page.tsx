@@ -19,7 +19,7 @@
 import { useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { createClientComponentClient } from "@supabase/auth-helpers-nextjs";
-import { brandConfig } from "@/brand.config";
+import { brandConfig } from '@/config/brand.config';
 import type { Database } from "@/types/database";
 
 export default function AdminLoginPage() {

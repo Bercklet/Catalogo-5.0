@@ -1,7 +1,7 @@
 "use client";
 
 import type { ProductCategory, CatalogFilters } from "@/types/product";
-import { brandConfig } from "@/brand.config";
+import { brandConfig } from '@/config/brand.config';
 
 interface FilterBarProps {
   categories:  ProductCategory[];

@@ -7,7 +7,7 @@
 
 import Link from "next/link";
 import { useCartStore } from "@/store/cart.store";
-import { brandConfig } from "@/brand.config";
+import { brandConfig } from '@/config/brand.config';
 
 export function Navbar() {
   const { toggleCart, totalItems } = useCartStore();

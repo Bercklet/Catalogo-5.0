@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import type { Product } from "@/types/product";
-import { brandConfig } from "@/brand.config";
+import { brandConfig } from '@/config/brand.config';
 import { formatPrice } from "@/lib/utils/format";
 
 interface ProductCardProps {

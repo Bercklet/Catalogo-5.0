@@ -5,7 +5,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { InventoryForm } from "@/components/InventoryForm";
-import { brandConfig } from "@/brand.config";
+import { brandConfig } from "@/config/brand.config";
 
 export const metadata: Metadata = {
   title: `Nuevo producto — Admin — ${brandConfig.brand.name}`,

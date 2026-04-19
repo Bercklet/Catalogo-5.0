@@ -1,0 +1,49 @@
+# Query: @/brand.config
+# ContextLines: 1
+
+9 results - 9 files
+
+src\app\error.tsx:
+  14  import Link from "next/link";
+  15: import { brandConfig } from "@/config/brand.config";
+  16  
+
+src\app\not-found.tsx:
+  1  import Link from "next/link";
+  2: import { brandConfig } from "@/config/brand.config";
+  3  
+
+src\app\admin\page.tsx:
+  14  import { formatPrice } from "@/lib/utils/format";
+  15: import { brandConfig } from "@/config/brand.config";
+  16  
+
+src\app\admin\products\[id]\page.tsx:
+   9  import { mockProducts } from "@/constants/mockData";
+  10: import { brandConfig } from "@/config/brand.config";
+  11  
+
+src\app\admin\products\new\page.tsx:
+  7  import { InventoryForm } from "@/components/InventoryForm";
+  8: import { brandConfig } from "@/config/brand.config";
+  9  
+
+src\app\order\confirmation\page.tsx:
+  11  import type { Metadata } from "next";
+  12: import { brandConfig } from "@/config/brand.config";
+  13  import { formatPrice } from "@/lib/utils/format";
+
+src\components\CheckoutModal.tsx:
+  20  import { formatPrice }  from "@/lib/utils/format";
+  21: import { brandConfig }  from "@/config/brand.config";
+  22  
+
+src\components\SEOMeta.tsx:
+  15  import type { Product }  from "@/types/product";
+  16: import { brandConfig }   from "@/config/brand.config";
+  17  
+
+src\lib\utils\format.ts:
+  6  
+  7: import { brandConfig } from "@/config/brand.config";
+  8  

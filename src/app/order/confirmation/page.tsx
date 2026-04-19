@@ -9,7 +9,7 @@
 
 import Link from "next/link";
 import type { Metadata } from "next";
-import { brandConfig } from "@/brand.config";
+import { brandConfig } from "@/config/brand.config";
 import { formatPrice } from "@/lib/utils/format";
 
 export const metadata: Metadata = {

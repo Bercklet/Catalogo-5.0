@@ -11,7 +11,7 @@ import type { Metadata } from "next";
 import { ProductDetailView } from "@/components/ProductDetailView";
 import { ProductCard } from "@/components/ProductCard";
 import { mockProducts } from "@/constants/mockData";
-import { brandConfig } from "@/brand.config";
+import { brandConfig } from '@/config/brand.config';
 
 interface PageProps {
   params: { slug: string };

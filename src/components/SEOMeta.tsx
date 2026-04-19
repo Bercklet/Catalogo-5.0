@@ -13,7 +13,7 @@
 
 import type { Metadata } from "next";
 import type { Product }  from "@/types/product";
-import { brandConfig }   from "@/brand.config";
+import { brandConfig }   from "@/config/brand.config";
 
 const SITE_URL  = process.env.NEXT_PUBLIC_SITE_URL ?? "https://maison-catalog.vercel.app";
 const SITE_NAME = brandConfig.brand.name;

@@ -12,7 +12,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { mockProducts } from "@/constants/mockData";
 import { formatPrice } from "@/lib/utils/format";
-import { brandConfig } from "@/brand.config";
+import { brandConfig } from "@/config/brand.config";
 
 export const metadata: Metadata = {
   title: `Admin — ${brandConfig.brand.name}`,

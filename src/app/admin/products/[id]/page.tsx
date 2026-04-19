@@ -7,7 +7,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { InventoryForm } from "@/components/InventoryForm";
 import { mockProducts } from "@/constants/mockData";
-import { brandConfig } from "@/brand.config";
+import { brandConfig } from "@/config/brand.config";
 
 interface PageProps {
   params: { id: string };

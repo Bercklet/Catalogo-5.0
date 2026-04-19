@@ -12,7 +12,7 @@
 
 import { useEffect } from "react";
 import Link from "next/link";
-import { brandConfig } from "@/brand.config";
+import { brandConfig } from "@/config/brand.config";
 
 interface ErrorProps {
   error:  Error & { digest?: string };

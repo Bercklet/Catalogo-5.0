@@ -4,7 +4,7 @@
  * Utilidades de formateo vinculadas a brandConfig.
  */
 
-import { brandConfig } from "@/brand.config";
+import { brandConfig } from "@/config/brand.config";
 
 /**
  * Formatea un precio según la moneda y locale de la marca.

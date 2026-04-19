@@ -13,7 +13,7 @@ import { Suspense } from "react";
 import { CatalogClient } from "@/components/CatalogClient";
 import { SkeletonCard } from "@/components/SkeletonCard";
 import { mockProducts, mockCategories } from "@/constants/mockData";
-import { brandConfig } from "@/brand.config";
+import { brandConfig } from '@/config/brand.config';
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
