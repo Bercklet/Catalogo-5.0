@@ -5,9 +5,10 @@ const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
 const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
 
 if (!supabaseUrl || !supabaseAnonKey) {
-  throw new Error('Faltan variables de entorno de Supabase. Revisa .env.local');
+  throw new Error('Faltan las variables de entorno de Supabase (NEXT_PUBLIC_SUPABASE_URL y NEXT_PUBLIC_SUPABASE_ANON_KEY)');
 }
 
+// Cliente tipado correctamente para toda la aplicación
 export const supabase = createClient<Database>(supabaseUrl, supabaseAnonKey, {
   auth: {
     persistSession: true,
@@ -15,7 +16,7 @@ export const supabase = createClient<Database>(supabaseUrl, supabaseAnonKey, {
   },
 });
 
-// Cliente recomendado para Server Components y Route Handlers
+// Cliente recomendado para Server Components y API Routes (Route Handlers)
 export const createServerClient = () => {
   return createClient<Database>(supabaseUrl, supabaseAnonKey);
 };
